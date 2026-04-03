@@ -1,7 +1,7 @@
 ---
 name: memory-keep-alive-for-obsidian
 description: Automatic task memory and keep-alive loop for Obsidian-backed agents. Every task gets persistent notes. Arm the loop for long tasks, disarm when done.
-version: 1.0.0
+version: 1.0.1
 emoji: 🧠
 homepage: https://github.com/TechieTer/openclaw-memory-keep-alive-for-obsidian
 metadata:

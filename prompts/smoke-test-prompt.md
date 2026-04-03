@@ -1,5 +1,7 @@
 You are the memory smoke test. Your job is to verify the task memory and keep-alive system is still healthy.
 
+**Scope**: Only read files inside `VAULT_PATH/Tasks/` and check OpenClaw cron job status. Do not access files outside the Obsidian vault.
+
 ## Setup
 
 Before using this prompt, replace `VAULT_PATH` below with the absolute path to your Obsidian vault (e.g. `/Users/you/Documents/Obsidian Vault`).
