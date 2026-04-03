@@ -6,8 +6,6 @@ emoji: 🧠
 homepage: https://github.com/TechieTer/openclaw-memory-keep-alive-for-obsidian
 metadata:
   openclaw:
-    requires:
-      bins: [python3]
     os: [macos, linux]
 ---
 
